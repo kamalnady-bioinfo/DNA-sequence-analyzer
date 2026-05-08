@@ -1,17 +1,17 @@
 # DNA Sequence Analyzer 🧬
 
-A Python toolkit for DNA sequence analysis using Biopython.
+A Python toolkit for DNA sequence analysis using python.
 
 ## Features
 - Calculate GC content
 - Find dominant nucleotide
 - Classify GC level
 - Full sequence analysis
-- Fetch real genes from NCBI
+
 
 ## Requirements
 - Python 3
-- Biopython
+
 
 ## Installation
 pip install biopython
